@@ -3,7 +3,7 @@
 # mpv-AppImage 🐧
 
 [![GitHub Downloads](https://img.shields.io/github/downloads/pkgforge-dev/mpv-AppImage/total?logo=github&label=GitHub%20Downloads)](https://github.com/pkgforge-dev/mpv-AppImage/releases/latest)
-[![Downloads per Month](https://img.shields.io/badge/dynamic/json?url=https://cdn.jsdelivr.net/gh/pkgforge-dev/Anylinux-stats@main/.github/repos.stats.monthly.json&query=%24%5B%27mpv-AppImage%27%5D&label=Downloads%2FMonth&color=blue)](https://github.com/pkgforge-dev/Anylinux-stats)
+[![Downloads per Month](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/pkgforge-dev/Anylinux-stats/main/.github/repos.stats.monthly.json&query=%24%5B%27mpv-AppImage%27%5D&label=Downloads%2FMonth&color=blue)](https://github.com/pkgforge-dev/Anylinux-stats)
 [![CI Build Status](https://github.com/pkgforge-dev/mpv-AppImage/actions/workflows/appimage.yml/badge.svg)](https://github.com/pkgforge-dev/mpv-AppImage/releases/latest)
 [![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/mpv-AppImage)](https://github.com/pkgforge-dev/mpv-AppImage/releases/latest)
 
